@@ -79,7 +79,58 @@ The cities and towns this repository names — **13 cities**, **100 towns** and 
 | Livno | town | 43.8259 | 17.0042 |
 | Ljubinje | town | 42.9517 | 18.0862 |
 | Ljubuški | town | 43.1963 | 17.5448 |
-
-The other 53 towns are in the same files, in name order within their part.
+| Lopare | town | 44.6368 | 18.8438 |
+| Lukavac | town | 44.5344 | 18.5325 |
+| Lukavica | town | 43.8219 | 18.3682 |
+| Maglaj | town | 44.5469 | 18.1010 |
+| Milići | town | 44.1692 | 19.0789 |
+| Modriča | town | 44.9565 | 18.3011 |
+| Mrkonjić Grad | town | 44.4166 | 17.0843 |
+| Neum | town | 42.9259 | 17.6157 |
+| Nevesinje | town | 43.2573 | 18.1119 |
+| Novi Grad | town | 45.0490 | 16.3776 |
+| Novi Travnik | town | 44.1707 | 17.6577 |
+| Odžak | town | 45.0120 | 18.3261 |
+| Olovo | town | 44.1269 | 18.5802 |
+| Orašje | town | 45.0343 | 18.6943 |
+| Pale | town | 43.8142 | 18.5696 |
+| Posušje | town | 43.4712 | 17.3271 |
+| Prnjavor | town | 44.8686 | 17.6632 |
+| Prozor | town | 43.8217 | 17.6089 |
+| Rogatica | town | 43.8003 | 19.0019 |
+| Rudo | town | 43.6174 | 19.3656 |
+| Sanski Most | town | 44.7652 | 16.6657 |
+| Sokolac | town | 43.9359 | 18.7963 |
+| Srbac | town | 45.0954 | 17.5199 |
+| Srebrenica | town | 44.1063 | 19.2953 |
+| Srebrenik | town | 44.7049 | 18.4913 |
+| Stanari | town | 44.7517 | 17.8379 |
+| Stolac | town | 43.0831 | 17.9580 |
+| Teslić | town | 44.6066 | 17.8595 |
+| Tešanj | town | 44.6129 | 17.9858 |
+| Tomislavgrad | town | 43.7169 | 17.2278 |
+| Travnik | town | 44.2259 | 17.6662 |
+| Trnovo | town | 43.6655 | 18.4465 |
+| Trnovo | town | 43.6722 | 18.4488 |
+| Ugljevik | town | 44.6930 | 18.9946 |
+| Vareš | town | 44.1634 | 18.3285 |
+| Velika Kladuša | town | 45.1843 | 15.8069 |
+| Visoko | town | 43.9895 | 18.1816 |
+| Vitez | town | 44.1508 | 17.7915 |
+| Višegrad | town | 43.7862 | 19.2940 |
+| Vlasenica | town | 44.1821 | 18.9412 |
+| Vogošća | town | 43.9018 | 18.3433 |
+| Zavidovići | town | 44.4389 | 18.1458 |
+| Čajniče | town | 43.5566 | 19.0722 |
+| Čapljina | town | 43.1133 | 17.7050 |
+| Čelinac | town | 44.7242 | 17.3194 |
+| Čelić | town | 44.7225 | 18.8200 |
+| Čitluk | town | 43.2267 | 17.6963 |
+| Šamac | town | 45.0607 | 18.4693 |
+| Šekovići | town | 44.2978 | 18.8524 |
+| Šipovo | town | 44.2809 | 17.0853 |
+| Široki Brijeg | town | 43.3832 | 17.5929 |
+| Žepče | town | 44.4242 | 18.0376 |
+| Živinice | town | 44.4516 | 18.6501 |
 
 Every settlement this country has — down to the hamlets and the neighbourhoods — is in `cities/`, one row per place, the same `[id, lat, lon, name, kind]` shape as `places/`.
