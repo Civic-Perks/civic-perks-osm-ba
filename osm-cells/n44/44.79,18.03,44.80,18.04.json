@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":44.79,"west":18.03,"north":44.8,"east":18.04},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/6820808860",44.79945,18.03027,"","amenity/grave_yard"],["way/207112437",44.79966,18.03045,"Гробље","landuse/cemetery"]]}

@@ -4,8 +4,9 @@ The named places and the cities of **Bosnia and Herzegovina** (BA), cut so
 a map can read one part at a time. Every row is `[id, lat, lon, name, kind]`: the OSM id,
 the point, the name and the tag pair that draws it.
 
-- 26,801 places in 3 part(s) of this repository
+- 73,472 places in 6 part(s) of this repository
 - 14,606 cities, towns, villages and hamlets in 2 file(s) under `cities/`
+- 4,425 transport stops and 210 route relations under `transport/` (stops `[id, lat, lon, name, kind, mode, routeIds[]]`; routes `[routeId, mode, ref, name, from, to, operator, colour, destinations[], stops[]]`)
 - source: OpenStreetMap, Geofabrik extract
 - licence: ODbL-1.0 — data © OpenStreetMap contributors
 
@@ -124,7 +125,7 @@ The cities and towns this repository names — **13 cities**, **100 towns** and 
 | Čajniče | town | 43.5566 | 19.0722 |
 | Čapljina | town | 43.1133 | 17.7050 |
 | Čelinac | town | 44.7242 | 17.3194 |
-| Čelić | town | 44.7225 | 18.8200 |
+| Čelić | town | 44.7212 | 18.8204 |
 | Čitluk | town | 43.2267 | 17.6963 |
 | Šamac | town | 45.0607 | 18.4693 |
 | Šekovići | town | 44.2978 | 18.8524 |

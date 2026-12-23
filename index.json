@@ -4,51 +4,91 @@
   "iso": "BA",
   "name": "Bosnia and Herzegovina"
  },
- "at": "2026-12-05T08:16:27Z",
+ "at": "2026-12-23T11:39:56Z",
  "source": "OpenStreetMap, Geofabrik extract",
  "license": "ODbL-1.0",
  "attribution": "\u00a9 OpenStreetMap contributors",
- "count": 26801,
+ "count": 73472,
  "parts": [
   {
    "file": "places/part-0001.json",
-   "count": 11647,
-   "bytes": 899802
+   "count": 12813,
+   "bytes": 899790,
+   "south": 42.5555,
+   "north": 43.5188
   },
   {
    "file": "places/part-0002.json",
-   "count": 11579,
-   "bytes": 899774
+   "count": 12890,
+   "bytes": 899766,
+   "south": 43.5188,
+   "north": 43.8555
   },
   {
    "file": "places/part-0003.json",
-   "count": 3575,
-   "bytes": 285738
+   "count": 12747,
+   "bytes": 899788,
+   "south": 43.8555,
+   "north": 44.2259
+  },
+  {
+   "file": "places/part-0004.json",
+   "count": 12471,
+   "bytes": 899745,
+   "south": 44.2258,
+   "north": 44.6973
+  },
+  {
+   "file": "places/part-0005.json",
+   "count": 12786,
+   "bytes": 899809,
+   "south": 44.6974,
+   "north": 44.8505
+  },
+  {
+   "file": "places/part-0006.json",
+   "count": 9765,
+   "bytes": 694978,
+   "south": 44.8504,
+   "north": 45.3591
   }
  ],
- "bytes": 2085314,
+ "bytes": 5193876,
  "maxBytesPerPart": 900000,
  "row": "[id, lat, lon, name, kind]",
  "cities": {
+  "row": "[id, lat, lon, name, kind]",
+  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot",
   "count": 14606,
   "parts": [
    {
     "file": "cities/part-0001.json",
     "count": 12988,
-    "bytes": 899810
+    "bytes": 899798,
+    "south": 42.5685,
+    "north": 44.8698
    },
    {
     "file": "cities/part-0002.json",
     "count": 1618,
-    "bytes": 111321
+    "bytes": 111326,
+    "south": 44.8697,
+    "north": 45.2641
    }
   ],
-  "bytes": 1011131,
-  "row": "[id, lat, lon, name, kind]",
-  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot"
+  "bytes": 1011124
+ },
+ "transport": {
+  "schema": "civic-perks.osm-transport/country/1",
+  "at": "2026-12-23T11:39:56Z",
+  "count": 4425,
+  "routes": 210,
+  "parts": 1,
+  "routeParts": 1,
+  "index": "transport/index.json"
  },
  "repository": "civic-perks-osm-ba",
  "repositoryOf": 1,
  "repositoryIndex": 1,
- "cells": 4566
+ "cells": 15423
 }

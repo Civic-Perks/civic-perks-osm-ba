@@ -1,0 +1,36 @@
+{
+ "schema": "civic-perks.osm-transport/country/1",
+ "country": {
+  "iso": "BA",
+  "name": "Bosnia and Herzegovina"
+ },
+ "at": "2026-12-23T11:39:56Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 4425,
+ "parts": [
+  {
+   "file": "transport/stops/part-0001.json",
+   "count": 4425,
+   "bytes": 440292,
+   "south": 42.6534,
+   "north": 45.2568
+  }
+ ],
+ "bytes": 440292,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind, mode, routeIds[]]",
+ "routes": {
+  "count": 210,
+  "parts": [
+   {
+    "file": "transport/routes/part-0001.json",
+    "count": 210,
+    "bytes": 109218
+   }
+  ],
+  "bytes": 109218,
+  "row": "[routeId, mode, ref, name, from, to, operator, colour, destinations[], stops[]]"
+ }
+}
